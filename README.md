@@ -8,13 +8,13 @@ Software engineer in the Nashville area (Mount Juliet, TN). I write C++, C#, Pyt
 
 ## Local AI research
 
-I run small ML experiments on my own desktop — an RTX 3060 plus a Tesla V100 — using llama.cpp and KoboldCpp. The public write-ups cover mixed-GPU local coding agents and the launcher I use to run them:
+The center of this work is a graphical [Local AI Launcher](https://github.com/calebtt/local-ai-v100-3060-stack). It lets me pick a model and a llama.cpp backend, start or stop it, and keep OpenCode profiles in sync, and it can swap in ComfyUI so only one stack uses the GPUs at a time.
 
-- **[local-ai-v100-3060-stack](https://github.com/calebtt/local-ai-v100-3060-stack)**: catalog, GTK 3 launcher, llama.cpp backend pins, and OpenCode sync for this 3060 + V100 desktop.
-- **[nemotron-bolt-v100-3060-opencode](https://github.com/calebtt/nemotron-bolt-v100-3060-opencode)**: Nemotron Bolt running all-GPU on llama.cpp and OpenCode with those two cards.
-- **[qwen3.8-27b-3060-2060-opencode](https://github.com/calebtt/qwen3.8-27b-3060-2060-opencode)**: Qwen3.8 27B as a local coding agent in OpenCode, served with KoboldCpp.
+I use that setup for small on-desktop ML experiments and local coding agents, including work on whether continued training of small open models on math data changes general capability.
 
-I am also studying whether continued training of small open models on math data changes general capability.
+## Music
+
+I also dabble in music production, generating darkwave, goth-pop, and dark-pop locally with AI models on my desktop.
 
 ## Voice agents and telephony
 
@@ -42,7 +42,7 @@ Models are published on [Hugging Face](https://huggingface.co/calebt9990).
 ## Stack
 
 - **Languages:** C++, C#, Python, Java, Kotlin
-- **AI / ML:** llama.cpp, KoboldCpp, ONNX Runtime, DeBERTa, YOLO11, Silero VAD, local speech-to-text and text-to-speech
+- **AI / ML:** llama.cpp, ONNX Runtime, DeBERTa, YOLO11, Silero VAD, local speech-to-text and text-to-speech
 - **Platforms:** .NET, Android / GrapheneOS, Linux (GTK), SIP / PBX
 - **Systems:** multithreading, input simulation, REST, WebSockets
 
