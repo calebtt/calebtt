@@ -8,7 +8,7 @@ Software engineer in the Nashville area (Mount Juliet, TN). I write C++, C#, Pyt
 
 ## Local AI research
 
-The center of this work is a graphical [Local AI Launcher](https://github.com/calebtt/local-ai-v100-3060-stack). It lets me pick a model and a llama.cpp backend, start or stop it, and keep OpenCode profiles in sync, and it can swap in ComfyUI so only one stack uses the GPUs at a time.
+The center of this work is a graphical [Local AI Launcher](https://github.com/calebtt/local-ai-v100-3060-stack) that pairs each model with its own custom inference engine build, launches it, and updates the matching OpenCode profile. It can also swap in ComfyUI so only one stack uses the GPUs at a time.
 
 I use that setup for small on-desktop ML experiments and local coding agents, including work on whether continued training of small open models on math data changes general capability.
 
