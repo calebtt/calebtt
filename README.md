@@ -1,8 +1,20 @@
 # Hi, I'm Caleb
 
-Software engineer in Nashville, TN, writing C#/.NET, C++, and Python. I mostly build small, focused libraries and the tools on top of them.
+Software engineer in the Nashville area (Mount Juliet, TN). I write C++, C#, Python, and Java, and I build systems that can run on-device and keep user data off the cloud when it does not need to be there.
 
-Right now I'm working on voice agents that use a real phone line: SIP telephony, speech detection, echo cancellation, and the pieces that let an AI agent place and answer calls.
+## VOS
+
+**[VOS](https://github.com/calebtt/vos)** is a privacy-focused agent OS layer on GrapheneOS. You talk, and the agent can operate the phone — apps, settings, messages, and audio — with a strict split between a networked planner and a privileged actuator that has no `INTERNET` permission. It is public, pre-1.0, and experimental.
+
+## Local AI research
+
+I run small ML experiments on my own desktop — an RTX 3060 plus a Tesla V100 — using llama.cpp and KoboldCpp. The public write-ups cover mixed-GPU local coding agents and the launcher I use to run them:
+
+- **[local-ai-v100-3060-stack](https://github.com/calebtt/local-ai-v100-3060-stack)**: catalog, GTK 3 launcher, llama.cpp backend pins, and OpenCode sync for this 3060 + V100 desktop.
+- **[nemotron-bolt-v100-3060-opencode](https://github.com/calebtt/nemotron-bolt-v100-3060-opencode)**: Nemotron Bolt running all-GPU on llama.cpp and OpenCode with those two cards.
+- **[qwen3.8-27b-3060-2060-opencode](https://github.com/calebtt/qwen3.8-27b-3060-2060-opencode)**: Qwen3.8 27B as a local coding agent in OpenCode, served with KoboldCpp.
+
+I am also studying whether continued training of small open models on math data changes general capability.
 
 ## Voice agents and telephony
 
@@ -26,6 +38,13 @@ Models are published on [Hugging Face](https://huggingface.co/calebt9990).
 - **[XMapLib](https://github.com/calebtt/XMapLib)**: maps Xbox controller input to keyboard and mouse input on Windows, with rebindable keys and adjustable mouse sensitivity.
 - **[impcool_sol](https://github.com/calebtt/impcool_sol)**: a thread pool for long-running tasks that uses immutability to keep the implementation simple.
 - **[StreamToActionTranslator](https://github.com/calebtt/StreamToActionTranslator)**: the XMapLib keyboard core as a C++23 CMake library that turns an input stream into function calls, with unit tests.
+
+## Stack
+
+- **Languages:** C++, C#, Python, Java, Kotlin
+- **AI / ML:** llama.cpp, KoboldCpp, ONNX Runtime, DeBERTa, YOLO11, Silero VAD, local speech-to-text and text-to-speech
+- **Platforms:** .NET, Android / GrapheneOS, Linux (GTK), SIP / PBX
+- **Systems:** multithreading, input simulation, REST, WebSockets
 
 ## Contact
 
