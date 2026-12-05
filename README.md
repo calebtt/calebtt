@@ -14,7 +14,7 @@ I use that setup for small on-desktop ML experiments and local coding agents, in
 
 ## Music
 
-I also dabble in music production, generating darkwave, goth-pop, and dark-pop locally with AI models on my desktop.
+I also dabble in music production, generating with AI models on my desktop.
 
 ## Voice agents and telephony
 
